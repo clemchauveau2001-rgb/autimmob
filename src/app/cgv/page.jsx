@@ -4,7 +4,7 @@ import Footer from '@/components/Footer'
 export const metadata = {
   title: 'Conditions générales de vente | Autimmob',
   description:
-    "Conditions générales de vente d'Autimmob SAS pour la vente de véhicules d'occasion, avec option de garantie commerciale payante.",
+    "Conditions générales de vente d'Autimmob SAS pour la vente de véhicules d'occasion, avec garantie commerciale de 12 mois offerte.",
 }
 
 const ARTICLES = [
@@ -36,10 +36,10 @@ const ARTICLES = [
     ],
   },
   {
-    titre: 'Article 5 : État du véhicule et garantie commerciale en option (payante)',
+    titre: 'Article 5 : État du véhicule et garantie commerciale',
     paragraphes: [
-      "1. Vente en l'état par défaut : Sauf souscription d'une option payante, le véhicule est vendu d'occasion dans l'état où il se trouve lors de la vente, avec son contrôle technique réglementaire à jour si exigé par la loi, et SANS GARANTIE COMMERCIALE CONTRACTUELLE INCLUSE.",
-      "2. Option Garantie Commerciale Payante (en supplément) : L'Acheteur a la possibilité de souscrire, en supplément du prix de vente du véhicule, une garantie commerciale complémentaire (ex. garantie mécanique Moteur / Boîte / Pont de 3, 6, 12 ou 24 mois). La durée, la couverture, le tarif et le contrat spécifique de cette garantie optionnelle sont détaillés et mentionnés de manière explicite sur le Bon de Commande.",
+      "1. Garantie commerciale offerte : Les véhicules vendus par Autimmob bénéficient d'une garantie commerciale de 12 mois offerte (moteur, boîte de vitesses et ponts, sans franchise ni vétusté, dans la limite du plafond indiqué au contrat), sous réserve de l'éligibilité du véhicule. Le contrôle technique réglementaire est à jour si exigé par la loi.",
+      "2. Offres supplémentaires (payantes) : L'Acheteur a la possibilité de souscrire, en supplément du prix de vente du véhicule, une extension de garantie (formules Intermédiaire ou Solution). La durée, la couverture, le tarif et le contrat spécifique de cette garantie optionnelle sont détaillés et mentionnés de manière explicite sur le Bon de Commande.",
       "3. Garanties légales : Dans tous les cas, s'appliquent les garanties légales d'ordre public prévues par la loi (garantie des vices cachés au sens de l'article 1641 du Code civil et garantie légale de conformité pour les consommateurs au sens de l'article L. 217-3 du Code de la consommation).",
     ],
   },
@@ -71,7 +71,7 @@ export default function CGVPage() {
               Conditions générales de vente
             </h1>
             <p className="mt-4 text-[#888] leading-relaxed">
-              Vente de véhicules d&apos;occasion, avec option de garantie commerciale payante.
+              Vente de véhicules d&apos;occasion, avec garantie commerciale de 12 mois offerte.
             </p>
           </div>
         </section>

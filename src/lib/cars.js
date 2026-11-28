@@ -46,7 +46,7 @@ const toutesLesVoitures = [
       'Berline diesel HDi 100 ch, boîte manuelle',
       'Essai possible sur rendez-vous à Saint-Martin-de-Crau',
     ],
-    garanties: ['Garantie selon conditions de vente Autimmob', 'Contrôle sur 133 points'],
+    garanties: ['Garantie 12 mois offerte (moteur, boîte, ponts)', 'Contrôle sur 133 points'],
     media: {
       photos: [
         { url: '/cars/citroen-c-elysee/trois-quarts-avant.jpg', alt: 'Citroën C-Elysée, trois-quarts avant' },
@@ -90,7 +90,7 @@ const toutesLesVoitures = [
       'Moteur essence 1.6 de 105 ch, boîte manuelle',
       'Essai possible sur rendez-vous à Saint-Martin-de-Crau',
     ],
-    garanties: ['Garantie selon conditions de vente Autimmob', 'Contrôle sur 133 points'],
+    garanties: ['Garantie 12 mois offerte (moteur, boîte, ponts)', 'Contrôle sur 133 points'],
     media: {
       photos: [
         { url: '/cars/opel-meriva/face.jpg', alt: 'Opel Meriva, vue de face' },
@@ -129,7 +129,7 @@ const toutesLesVoitures = [
       'Attelage monté',
       'Essai possible sur rendez-vous à Saint-Martin-de-Crau',
     ],
-    garanties: ['Garantie selon conditions de vente Autimmob', 'Contrôle sur 133 points'],
+    garanties: ['Garantie 12 mois offerte (moteur, boîte, ponts)', 'Contrôle sur 133 points'],
     media: {
       photos: [
         { url: '/cars/porsche-cayenne-turbo/01-face.jpg', alt: 'Porsche Cayenne Turbo, vue de face' },
@@ -169,7 +169,7 @@ const toutesLesVoitures = [
       'Compartiment moteur propre, photos à l\'appui',
       'Essai possible sur rendez-vous à Saint-Martin-de-Crau',
     ],
-    garanties: ['Garantie selon conditions de vente Autimmob', 'Contrôle sur 133 points'],
+    garanties: ['Garantie 12 mois offerte (moteur, boîte, ponts)', 'Contrôle sur 133 points'],
     media: {
       photos: [
         { url: '/cars/ford-fiesta-2014/face.jpg', alt: 'Ford Fiesta 2014, vue de face' },

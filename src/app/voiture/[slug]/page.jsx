@@ -1,3 +1,4 @@
+import { WarrantyBadge, WarrantyOffers } from '@/components/WarrantyBadge'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import { cars, getCar, CATEGORY_META } from '@/lib/cars'
@@ -109,6 +110,7 @@ export default async function VehiclePage({ params }) {
               <p className="mt-2 text-[#888] text-lg">
                 {[car.annee, formatKm(car.km), car.moteur].filter(Boolean).join(' · ')}
               </p>
+              {car.vendeur === 'autimmob' && <WarrantyBadge />}
 
               {/* Prix — visible tout de suite sur mobile (sur grand écran il est dans la colonne de droite) */}
               <div className="mt-5 flex items-baseline gap-2 lg:hidden">
@@ -156,6 +158,8 @@ export default async function VehiclePage({ params }) {
                   </span>
                 ))}
               </div>
+
+              {car.vendeur === 'autimmob' && <WarrantyOffers />}
 
               {/* Vehicle history */}
               <VehicleHistory historique={car.historique} />
