@@ -150,7 +150,7 @@ const toutesLesVoitures = [
     marque: 'Ford',
     modele: 'Fiesta 1.25 82 Trend',
     annee: 2014,
-    prix: 4600,
+    prix: 4950,
     km: 123762,
     moteur: '1.25 essence',
     puissance: 82,
