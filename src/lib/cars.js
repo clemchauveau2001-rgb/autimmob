@@ -51,7 +51,7 @@ const toutesLesVoitures = [
     garanties: ['Garantie 12 mois offerte (valeur 290 €)', 'Historique complet'],
     media: {
       photos: [],
-      views360: [],
+      views360: photos360('citroen-ds3', ['interieur']),
       videos: [],
     },
   },
@@ -98,7 +98,7 @@ const toutesLesVoitures = [
         { url: '/cars/opel-mokka/coffre.jpg', alt: 'Opel Mokka, coffre' },
         { url: '/cars/opel-mokka/moteur.jpg', alt: 'Opel Mokka, compartiment moteur 1.4 Turbo Ecotec' },
       ],
-      views360: [],
+      views360: photos360('opel-mokka', ['interieur']),
       videos: [],
     },
   },
