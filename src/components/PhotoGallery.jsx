@@ -47,7 +47,7 @@ export default function PhotoGallery({ photos = [] }) {
             className="absolute inset-0"
           >
             {photos[idx].panorama ? (
-              <Viewer360PSV fill panorama={photos[idx].panorama} label={photos[idx].label} />
+              <Viewer360PSV fill panorama={photos[idx].panorama} label={photos[idx].label} depart={photos[idx].depart} />
             ) : (
               <img
                 src={photos[idx].url}

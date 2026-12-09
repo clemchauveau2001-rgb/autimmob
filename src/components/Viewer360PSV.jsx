@@ -16,7 +16,7 @@ async function fileExists(url) {
   }
 }
 
-export default function Viewer360PSV({ panorama, label = 'Photo', fill = false }) {
+export default function Viewer360PSV({ panorama, label = 'Photo', fill = false, depart }) {
   const containerRef = useRef(null)
   const viewerRef    = useRef(null)
   const [status, setStatus] = useState('loading') // loading | ready | missing | error
@@ -59,7 +59,9 @@ export default function Viewer360PSV({ panorama, label = 'Photo', fill = false }
           loadingImg: null,
           touchmoveTwoFingers: false,
           mousewheel: true,
-          defaultZoomLvl: 50,
+          defaultZoomLvl: depart?.zoom ?? 50,
+          ...(depart?.yaw != null ? { defaultYaw: `${depart.yaw}deg` } : {}),
+          ...(depart?.pitch != null ? { defaultPitch: `${depart.pitch}deg` } : {}),
           minFov: 30,
           maxFov: 90,
         })

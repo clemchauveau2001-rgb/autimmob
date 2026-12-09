@@ -53,6 +53,7 @@ export default function MediaTabs({ car }) {
       alt: `Visite 360° ${v.label}`,
       panorama: v.panorama,
       label: v.label,
+      depart: v.depart,
     })),
   ]
   const videos   = media.videos   || []   // [] = onglet Vidéo masqué

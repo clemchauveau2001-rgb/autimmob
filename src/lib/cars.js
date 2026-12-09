@@ -3,14 +3,16 @@
  * Déposer les fichiers dans /public/360/<slug>/ :
  *   exterieur.jpg  et  interieur.jpg   (JPG équirectangulaire 2:1, ex. 7680×3840)
  * puis, dans la voiture :  media: { ..., views360: photos360('<slug>') }
+ * Angle de départ de la vue (optionnel) : photos360('<slug>', ['interieur'], { interieur: { yaw: 127, pitch: -12, zoom: 5 } })
  */
-export function photos360(slug, vues = ['exterieur', 'interieur']) {
+export function photos360(slug, vues = ['exterieur', 'interieur'], departs = {}) {
   const LABELS = { exterieur: 'Extérieur', interieur: 'Intérieur' }
   return vues.map((v) => ({
     id: v,
     label: LABELS[v] ?? v,
     type: 'photo',
     panorama: `/360/${slug}/${v}.jpg`,
+    depart: departs[v], // angle de départ : { yaw, pitch (degrés), zoom (0 à 100) }
   }))
 }
 
@@ -62,7 +64,7 @@ const toutesLesVoitures = [
         { url: '/cars/citroen-ds3/coffre.jpg', alt: 'Citroën DS3 Sport Chic, coffre' },
         { url: '/cars/citroen-ds3/moteur.jpg', alt: 'Citroën DS3 Sport Chic, compartiment moteur 1.6 THP' },
       ],
-      views360: photos360('citroen-ds3', ['interieur']),
+      views360: photos360('citroen-ds3', ['interieur'], { interieur: { yaw: 48, pitch: -12, zoom: 5 } }),
       videos: [],
     },
   },
@@ -109,7 +111,7 @@ const toutesLesVoitures = [
         { url: '/cars/opel-mokka/coffre.jpg', alt: 'Opel Mokka, coffre' },
         { url: '/cars/opel-mokka/moteur.jpg', alt: 'Opel Mokka, compartiment moteur 1.4 Turbo Ecotec' },
       ],
-      views360: photos360('opel-mokka', ['interieur']),
+      views360: photos360('opel-mokka', ['interieur'], { interieur: { yaw: 127, pitch: -12, zoom: 5 } }),
       videos: [],
     },
   },
