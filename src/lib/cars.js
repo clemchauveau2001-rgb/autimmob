@@ -19,6 +19,90 @@ export function photos360(slug, vues = ['exterieur', 'interieur']) {
    Pour publier : supprimer la ligne `enLigne: false` du véhicule. */
 const toutesLesVoitures = [
   {
+    id: 'citroen-ds3',
+    slug: 'citroen-ds3',
+    enLigne: false, // masquée en attendant les photos : supprimer cette ligne pour publier
+    dossierDrive: 'Citroën DS3', // sous-dossier Drive AUTIMMOB/voiture/ (utilisé par l'agent annonceur)
+    ajoutee: '2026-12-09', // date de mise en ligne : sert à la page Nouveautés (30 jours)
+    marque: 'Citroën',
+    modele: 'DS3 155 Sport Chic',
+    annee: 2012,
+    prix: 4990,
+    km: 130000,
+    moteur: '1.6 THP essence',
+    puissance: 155,
+    boite: 'Manuelle',
+    couleur: null,
+    category: 'sportive',
+    vendeur: 'autimmob',
+    description:
+      "Citroën DS3 155 ch en finition Sport Chic, mise en circulation le 24 février 2012, 130 000 km, boîte manuelle.\nCitadine sportive au caractère affirmé : châssis sport rabaissé, double sortie d'échappement chromée, becquet arrière et jantes alliage 17 pouces. Historique complet. Pompe à injection remplacée à 84 000 km, kit de distribution remplacé à 97 000 km, support de filtre à huile remplacé à 103 000 km. Très bien équipée\u00a0: sièges sport en Alcantara, climatisation automatique bizone, système audio HiFi avec caisson de basses, Bluetooth, USB et prise Jack, régulateur et limiteur de vitesse, aide au stationnement arrière, allumage automatique des feux et essuie-glaces automatiques, rétroviseurs rabattables électriquement. Visite et essai sur rendez-vous à Saint-Martin-de-Crau.",
+    points_forts: [
+      'Historique complet',
+      'Distribution remplacée à 97 000 km, pompe à injection remplacée à 84 000 km',
+      'Moteur 155 ch, châssis sport rabaissé',
+      'Jantes alliage 17 pouces, double sortie d\'échappement chromée, becquet arrière',
+      'Sièges sport Alcantara, volant sport cuir, pédalier aluminium',
+      'Climatisation automatique bizone, régulateur et limiteur de vitesse',
+      'Système audio HiFi avec caisson de basses, Bluetooth, USB',
+      '6 airbags, ESP, Isofix aux places arrière',
+      'Essai possible sur rendez-vous à Saint-Martin-de-Crau',
+    ],
+    garanties: ['Garantie 12 mois offerte (valeur 290 €)', 'Historique complet'],
+    media: {
+      photos: [],
+      views360: [],
+      videos: [],
+    },
+  },
+  {
+    id: 'opel-mokka',
+    slug: 'opel-mokka',
+    dossierDrive: 'Opel Mokka', // sous-dossier Drive AUTIMMOB/voiture/ (utilisé par l'agent annonceur)
+    ajoutee: '2026-12-09', // date de mise en ligne : sert à la page Nouveautés (30 jours)
+    marque: 'Opel',
+    modele: 'Mokka 1.4 Turbo 140 Cosmo',
+    annee: 2014,
+    prix: 6990,
+    km: 102500,
+    moteur: '1.4 Turbo essence',
+    puissance: 140,
+    boite: 'Manuelle',
+    couleur: 'Noir',
+    category: 'standard',
+    vendeur: 'autimmob',
+    description:
+      "Opel Mokka 1.4 Turbo 140 ch en finition Cosmo, mise en circulation le 10 juin 2014, première main, 102 500 km, boîte manuelle 6 vitesses.\nSUV compact au look affirmé, vif et confortable, avec un moteur Ecotec à chaîne de distribution et le Start & Stop. Carnet d'entretien et factures disponibles, 4 pneus récents. Très bien équipé\u00a0: jantes alliage 18 pouces, climatisation automatique bizone, GPS avec caméra de recul, écran couleur 7 pouces IntelliLink avec Bluetooth, USB et prise Aux, radars avant et arrière, régulateur et limiteur de vitesse, contrôle de pression des pneus, 4 vitres électriques, rétroviseurs électriques et rabattables, allumage automatique des feux et essuie-glace automatiques. Visite et essai sur rendez-vous à Saint-Martin-de-Crau.",
+    points_forts: [
+      'Première main, 102 500 km',
+      'Carnet d\'entretien et factures disponibles',
+      '4 pneus récents',
+      'Moteur 1.4 Turbo Ecotec 140 ch, distribution par chaîne',
+      'Finition Cosmo : jantes alliage 18 pouces, sellerie mixte tissu et cuir synthétique',
+      'GPS avec caméra de recul, radars avant et arrière',
+      'Climatisation automatique bizone, régulateur et limiteur de vitesse',
+      'Écran 7 pouces IntelliLink : Bluetooth, USB, prise Aux',
+      'Essai possible sur rendez-vous à Saint-Martin-de-Crau',
+    ],
+    garanties: ['Garantie 12 mois offerte (moteur, boîte, ponts)', 'Carnet d\'entretien et factures'],
+    media: {
+      photos: [
+        { url: '/cars/opel-mokka/trois-quarts-avant.jpg', alt: 'Opel Mokka, trois-quarts avant' },
+        { url: '/cars/opel-mokka/profil-gauche.jpg', alt: 'Opel Mokka, profil gauche' },
+        { url: '/cars/opel-mokka/trois-quarts-arriere.jpg', alt: 'Opel Mokka, trois-quarts arrière gauche' },
+        { url: '/cars/opel-mokka/trois-quarts-arriere-droit.jpg', alt: 'Opel Mokka, trois-quarts arrière droit' },
+        { url: '/cars/opel-mokka/arriere.jpg', alt: 'Opel Mokka, vue arrière' },
+        { url: '/cars/opel-mokka/habitacle.jpg', alt: 'Opel Mokka, poste de conduite' },
+        { url: '/cars/opel-mokka/habitacle-passager.jpg', alt: 'Opel Mokka, sièges avant et tableau de bord' },
+        { url: '/cars/opel-mokka/banquette.jpg', alt: 'Opel Mokka, banquette arrière' },
+        { url: '/cars/opel-mokka/coffre.jpg', alt: 'Opel Mokka, coffre' },
+        { url: '/cars/opel-mokka/moteur.jpg', alt: 'Opel Mokka, compartiment moteur 1.4 Turbo Ecotec' },
+      ],
+      views360: [],
+      videos: [],
+    },
+  },
+  {
     id: 'citroen-c-elysee',
     slug: 'citroen-c-elysee',
     dossierDrive: 'Citroën C-Elysée', // sous-dossier Drive AUTIMMOB/voiture/ (utilisé par l'agent annonceur)
