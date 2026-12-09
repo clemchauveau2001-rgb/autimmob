@@ -21,7 +21,6 @@ const toutesLesVoitures = [
   {
     id: 'citroen-ds3',
     slug: 'citroen-ds3',
-    enLigne: false, // masquée en attendant les photos : supprimer cette ligne pour publier
     dossierDrive: 'Citroën DS3', // sous-dossier Drive AUTIMMOB/voiture/ (utilisé par l'agent annonceur)
     ajoutee: '2026-12-09', // date de mise en ligne : sert à la page Nouveautés (30 jours)
     marque: 'Citroën',
@@ -32,11 +31,11 @@ const toutesLesVoitures = [
     moteur: '1.6 THP essence',
     puissance: 155,
     boite: 'Manuelle',
-    couleur: null,
+    couleur: 'Blanc, toit noir',
     category: 'sportive',
     vendeur: 'autimmob',
     description:
-      "Citroën DS3 155 ch en finition Sport Chic, mise en circulation le 24 février 2012, 130 000 km, boîte manuelle.\nCitadine sportive au caractère affirmé : châssis sport rabaissé, double sortie d'échappement chromée, becquet arrière et jantes alliage 17 pouces. Historique complet. Pompe à injection remplacée à 84 000 km, kit de distribution remplacé à 97 000 km, support de filtre à huile remplacé à 103 000 km. Très bien équipée\u00a0: sièges sport en Alcantara, climatisation automatique bizone, système audio HiFi avec caisson de basses, Bluetooth, USB et prise Jack, régulateur et limiteur de vitesse, aide au stationnement arrière, allumage automatique des feux et essuie-glaces automatiques, rétroviseurs rabattables électriquement. Visite et essai sur rendez-vous à Saint-Martin-de-Crau.",
+      "Citroën DS3 155 ch en finition Sport Chic, blanche à toit noir, mise en circulation le 24 février 2012, 130 000 km, boîte manuelle.\nCitadine sportive au caractère affirmé : châssis sport rabaissé, double sortie d'échappement chromée, becquet arrière et jantes alliage 17 pouces. Historique complet. Pompe à injection remplacée à 84 000 km, kit de distribution remplacé à 97 000 km, support de filtre à huile remplacé à 103 000 km. Très bien équipée\u00a0: sièges sport en Alcantara, climatisation automatique bizone, système audio HiFi avec caisson de basses, Bluetooth, USB et prise Jack, régulateur et limiteur de vitesse, aide au stationnement arrière, allumage automatique des feux et essuie-glaces automatiques, rétroviseurs rabattables électriquement. Visite et essai sur rendez-vous à Saint-Martin-de-Crau.",
     points_forts: [
       'Historique complet',
       'Distribution remplacée à 97 000 km, pompe à injection remplacée à 84 000 km',
@@ -50,7 +49,19 @@ const toutesLesVoitures = [
     ],
     garanties: ['Garantie 12 mois offerte (valeur 290 €)', 'Historique complet'],
     media: {
-      photos: [],
+      photos: [
+        { url: '/cars/citroen-ds3/trois-quarts-avant.jpg', alt: 'Citroën DS3 Sport Chic, trois-quarts avant' },
+        { url: '/cars/citroen-ds3/face.jpg', alt: 'Citroën DS3 Sport Chic, vue de face' },
+        { url: '/cars/citroen-ds3/profil-gauche.jpg', alt: 'Citroën DS3 Sport Chic, profil gauche' },
+        { url: '/cars/citroen-ds3/trois-quarts-arriere.jpg', alt: 'Citroën DS3 Sport Chic, trois-quarts arrière' },
+        { url: '/cars/citroen-ds3/arriere.jpg', alt: 'Citroën DS3 Sport Chic, vue arrière' },
+        { url: '/cars/citroen-ds3/profil-droit.jpg', alt: 'Citroën DS3 Sport Chic, profil droit' },
+        { url: '/cars/citroen-ds3/habitacle.jpg', alt: 'Citroën DS3 Sport Chic, poste de conduite' },
+        { url: '/cars/citroen-ds3/sieges-avant.jpg', alt: 'Citroën DS3 Sport Chic, sièges avant sport' },
+        { url: '/cars/citroen-ds3/banquette.jpg', alt: 'Citroën DS3 Sport Chic, banquette arrière' },
+        { url: '/cars/citroen-ds3/coffre.jpg', alt: 'Citroën DS3 Sport Chic, coffre' },
+        { url: '/cars/citroen-ds3/moteur.jpg', alt: 'Citroën DS3 Sport Chic, compartiment moteur 1.6 THP' },
+      ],
       views360: photos360('citroen-ds3', ['interieur']),
       videos: [],
     },
