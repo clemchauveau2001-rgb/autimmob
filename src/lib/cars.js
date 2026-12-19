@@ -18,7 +18,8 @@ export function photos360(slug, vues = ['exterieur', 'interieur'], departs = {})
 
 /* Stock réel : ajouter ici les véhicules au fur et à mesure (voir photos360 ci-dessus).
    `enLigne: false` = fiche prête mais masquée du site (liste, Nouveautés, sitemap, page directe).
-   Pour publier : supprimer la ligne `enLigne: false` du véhicule. */
+   Pour publier : supprimer la ligne `enLigne: false` du véhicule.
+   `vendu: true` = badge « Vendu » sur la carte et la fiche, la voiture reste visible. */
 const toutesLesVoitures = [
   {
     id: 'citroen-ds3',
@@ -71,6 +72,7 @@ const toutesLesVoitures = [
   {
     id: 'opel-mokka',
     slug: 'opel-mokka',
+    vendu: true, // affiche le badge « Vendu » (la fiche reste visible)
     dossierDrive: 'Opel Mokka', // sous-dossier Drive AUTIMMOB/voiture/ (utilisé par l'agent annonceur)
     ajoutee: '2026-12-09', // date de mise en ligne : sert à la page Nouveautés (30 jours)
     marque: 'Opel',
@@ -118,6 +120,7 @@ const toutesLesVoitures = [
   {
     id: 'citroen-c-elysee',
     slug: 'citroen-c-elysee',
+    vendu: true, // affiche le badge « Vendu » (la fiche reste visible)
     dossierDrive: 'Citroën C-Elysée', // sous-dossier Drive AUTIMMOB/voiture/ (utilisé par l'agent annonceur)
     ajoutee: '2026-11-23', // date de mise en ligne : sert à la page Nouveautés (30 jours)
     marque: 'Citroën',
@@ -167,7 +170,7 @@ const toutesLesVoitures = [
     marque: 'Opel',
     modele: 'Meriva 1.6 105 Cosmo',
     annee: 2008,
-    prix: 3990,
+    prix: 3450,
     km: 113406,
     moteur: '1.6 essence',
     puissance: 105,

@@ -90,6 +90,11 @@ export default async function VehiclePage({ params }) {
                 >
                   {meta.label}
                 </span>
+                {car.vendu && (
+                  <span className="text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 bg-[#C0392B] text-white">
+                    Vendu
+                  </span>
+                )}
                 {car.media?.views360?.length > 0 && (
                   <span className="flex items-center gap-1 text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 bg-[#111] text-white">
                     360°

@@ -80,13 +80,18 @@ export default function CarCard({ car, index = 0 }) {
             {/* Image area */}
             <div className="relative bg-[#F7F7F7] overflow-hidden" style={{ aspectRatio: '16/10' }}>
               {/* Category badge */}
-              <div className="absolute top-3 left-3 z-10">
+              <div className="absolute top-3 left-3 z-10 flex items-center gap-1.5">
                 <span
                   className="text-[10px] font-semibold uppercase tracking-wider px-2.5 py-1"
                   style={{ color: meta.color, background: meta.bg }}
                 >
                   {meta.label}
                 </span>
+                {car.vendu && (
+                  <span className="text-[10px] font-semibold uppercase tracking-wider px-2.5 py-1 bg-[#C0392B] text-white">
+                    Vendu
+                  </span>
+                )}
               </div>
               {/* 360° badge */}
               {car.a360 && (
