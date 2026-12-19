@@ -90,11 +90,6 @@ export default async function VehiclePage({ params }) {
                 >
                   {meta.label}
                 </span>
-                {car.vendu && (
-                  <span className="text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 bg-[#C0392B] text-white">
-                    Vendu
-                  </span>
-                )}
                 {car.media?.views360?.length > 0 && (
                   <span className="flex items-center gap-1 text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 bg-[#111] text-white">
                     360°
@@ -107,6 +102,16 @@ export default async function VehiclePage({ params }) {
                 >
                   {car.vendeur === 'autimmob' ? 'Autimmob' : 'Particulier'}
                 </span>
+                {car.reserve && !car.vendu && (
+                  <span className="ml-auto text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 bg-[#D97706] text-white">
+                    Réservé
+                  </span>
+                )}
+                {car.vendu && (
+                  <span className="ml-auto text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 bg-[#C0392B] text-white">
+                    Vendu
+                  </span>
+                )}
               </div>
 
               <h1 className="font-serif text-[clamp(2rem,5vw,3.5rem)] font-semibold leading-tight text-[#111]">

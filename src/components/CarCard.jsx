@@ -87,22 +87,29 @@ export default function CarCard({ car, index = 0 }) {
                 >
                   {meta.label}
                 </span>
-                {car.vendu && (
-                  <span className="text-[10px] font-semibold uppercase tracking-wider px-2.5 py-1 bg-[#C0392B] text-white">
-                    Vendu
-                  </span>
-                )}
               </div>
-              {/* 360° badge */}
-              {car.a360 && (
-                <div className="absolute top-3 right-3 z-10">
-                  <span className="flex items-center gap-1 text-[10px] font-semibold uppercase tracking-wider px-2.5 py-1 bg-[#111] text-white">
-                    <svg viewBox="0 0 12 12" width="9" height="9" fill="none" stroke="currentColor" strokeWidth="1.5">
-                      <circle cx="6" cy="6" r="4.5" />
-                      <path d="M2 6h8M6 2v8" strokeLinecap="round" />
-                    </svg>
-                    360°
-                  </span>
+              {/* Badges à droite : Vendu, 360° */}
+              {(car.vendu || car.reserve || car.a360) && (
+                <div className="absolute top-3 right-3 z-10 flex flex-col items-end gap-1.5">
+                  {car.vendu && (
+                    <span className="text-[10px] font-semibold uppercase tracking-wider px-2.5 py-1 bg-[#C0392B] text-white">
+                      Vendu
+                    </span>
+                  )}
+                  {car.reserve && !car.vendu && (
+                    <span className="text-[10px] font-semibold uppercase tracking-wider px-2.5 py-1 bg-[#D97706] text-white">
+                      Réservé
+                    </span>
+                  )}
+                  {car.a360 && (
+                    <span className="flex items-center gap-1 text-[10px] font-semibold uppercase tracking-wider px-2.5 py-1 bg-[#111] text-white">
+                      <svg viewBox="0 0 12 12" width="9" height="9" fill="none" stroke="currentColor" strokeWidth="1.5">
+                        <circle cx="6" cy="6" r="4.5" />
+                        <path d="M2 6h8M6 2v8" strokeLinecap="round" />
+                      </svg>
+                      360°
+                    </span>
+                  )}
                 </div>
               )}
               {/* Car SVG */}
